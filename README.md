@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/day-1%20of%20100-ffd43b?style=for-the-badge&labelColor=10202e" alt="Day 1 of 100">
-  <img src="https://img.shields.io/badge/projects-1%20of%20200-4b8bbe?style=for-the-badge&labelColor=10202e" alt="1 of 200 projects built">
+  <img src="https://img.shields.io/badge/projects-2%20of%20200-4b8bbe?style=for-the-badge&labelColor=10202e" alt="2 of 200 projects built">
   <img src="https://img.shields.io/badge/python-3-4b8bbe?style=for-the-badge&logo=python&logoColor=ffd43b&labelColor=10202e" alt="Python 3">
 </p>
 
@@ -34,7 +34,7 @@ The path comes from Dr. Angela Yu's [100 Days of Code: The Complete Python Pro B
 
 | Days | Progress |
 |:---:|:---|
-| [**001–010**](BUILD_LOG.md#days-001-010) | 🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
+| [**001–010**](BUILD_LOG.md#days-001-010) | 🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
 | **011–020** | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
 | **021–030** | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
 | **031–040** | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
