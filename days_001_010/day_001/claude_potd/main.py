@@ -14,10 +14,16 @@ temp_passphrase = agent1_passphrase
 agent1_passphrase = agent2_passphrase
 agent2_passphrase = temp_passphrase
 
-report = """========================================
-OPERATION: """+operation_code+"""
-========================================
-BEFORE THE SWITCH\n"""+agent1_name+""" | Hideout: """+agent2_hideout+''' | Passphrase: "'''+agent2_passphrase+'''"\n'''+agent2_name+""" | Hideout: """+agent1_hideout+''' | Passphrase: "'''+agent1_passphrase+'''"\n----------------------------------------
-AFTER THE SWITCH\n'''+agent1_name+""" | Hideout: """+agent1_hideout+''' | Passphrase: "'''+agent1_passphrase+'''"\n'''+agent2_name+""" | Hideout: """+agent2_hideout+''' | Passphrase: "'''+agent2_passphrase+'''"\n----------------------------------------
-RADIO CHECK\n'''+agent1_name+''' says "'''+agent1_passphrase+'''" from '''+ agent1_hideout+""".\n"""+agent2_name+''' replies "'''+agent2_passphrase+'''" from '''+ agent2_hideout+"""."""
+double_line = "========================================\n"
+single_line = "----------------------------------------\n"
+report = double_line + "OPERATION: " + operation_code + "\n" + double_line
+report = report + "BEFORE THE SWITCH\n"
+report = report + agent1_name + " | Hideout: " + agent2_hideout + ' | Passphrase: "' + agent2_passphrase + '"\n'
+report = report + agent2_name + " | Hideout: " + agent1_hideout + ' | Passphrase: "' + agent1_passphrase + '"\n'
+report = report + single_line + "AFTER THE SWITCH\n"
+report = report + agent1_name + " | Hideout: " + agent1_hideout + ' | Passphrase: "' + agent1_passphrase + '"\n'
+report = report + agent2_name + " | Hideout: " + agent2_hideout + ' | Passphrase: "' + agent2_passphrase + '"\n'
+report = report + single_line + "RADIO CHECK\n"
+report = report + agent1_name + ' says "' + agent1_passphrase + '" from ' + agent1_hideout + ".\n"
+report = report + agent2_name + ' replies "' + agent2_passphrase + '" from ' + agent2_hideout + "."
 print(report)
